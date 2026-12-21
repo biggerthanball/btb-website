@@ -139,12 +139,28 @@ p{margin:0}
 .hero .cta{justify-content:center}
 .b-glass{color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .b-glass:hover{background:rgba(255,255,255,.14)}
+.lead{width:100%;max-width:520px;margin:0 auto;padding:clamp(22px,3vw,30px);border-radius:24px;background:#fff;color:var(--char);text-align:center;text-shadow:none;box-shadow:0 24px 60px rgba(0,0,0,.35);scroll-margin-top:84px}
+.lead-h{font-size:clamp(30px,3.4vw,40px);line-height:1}
+.lead{position:relative}
+.lead-form{margin-top:18px;text-align:left;display:grid;gap:12px}
+.lf{display:grid;gap:6px;font-size:14px;font-weight:600;color:#36404A}
+.lf input{box-sizing:border-box;width:100%;min-height:52px;padding:0 16px;font:400 17px/1.2 Inter,system-ui,sans-serif;color:var(--char);background:#fff;border:1.5px solid var(--line);border-radius:14px;-webkit-appearance:none;appearance:none}
+.lf input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(109,179,230,.28)}
+.lf input[aria-invalid="true"]{border-color:#B3261E}
+.lead-form .btn{width:100%;margin-top:4px;border:0;cursor:pointer;font-family:inherit}
+.lead-form .btn[disabled]{opacity:.7;cursor:default}
+.hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.lead-err{margin:0;font-size:15px;line-height:1.45;color:#B3261E}
+.lead-err a{color:inherit;font-weight:600}
+.lead-sub{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--mute)}
+.getinfo{background:var(--char)}
+.getinfo .lead{margin:0 auto}
 .sports{position:relative;overflow:hidden;padding:22px 0 26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .sports-track{display:flex;width:max-content;animation:loop 40s linear infinite}
 .sports span{font-family:"Barlow Semi Condensed",sans-serif;font-weight:600;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:#7F8B97;padding:0 26px;white-space:nowrap}
 @keyframes loop{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.sports-track{animation:none}}
-@media(max-width:600px){.hero h1{font-size:clamp(40px,12.4vw,72px)}.hero h1 span{white-space:nowrap}.chip{font-size:13px;white-space:normal;text-align:center}.hero-logo{width:150px;margin-bottom:20px}.chip .loc{display:none}.hero .cta .btn{width:100%}}
+@media(max-width:600px){.hero h1{font-size:clamp(40px,12.4vw,72px)}.hero h1 span{white-space:nowrap}.chip{font-size:13px;white-space:normal;text-align:center}.hero-logo{width:150px;margin-bottom:20px}.chip .loc{display:none}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1 1 0;min-width:0;padding-left:12px;padding-right:12px}}
 /* launch video: sits on the same dark ground as the hero, like a screen */
 .film{background:#14171B;padding:0 var(--gut) clamp(64px,9vw,120px)}
 .film-frame{max-width:1080px;margin:0 auto;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#0E1013;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 90px rgba(0,0,0,.5),0 0 0 6px rgba(255,255,255,.03)}
@@ -207,7 +223,7 @@ html.lenis,html.lenis body{height:auto}
 .faqs .ask p{color:var(--soft)}
 @media(max-width:600px){.ask .cta,.ask .cta .btn{width:100%}}
 .ask .sm{display:none}
-@media(max-width:600px){.ask.slim .cta,.ask.slim .lg{display:none}.ask.slim .sm{display:inline}}
+@media(max-width:600px){.ask.slim p{display:none}.ask.slim .cta{flex-wrap:nowrap}.ask.slim .cta .btn{flex:1 1 0;width:auto;min-width:0;padding-left:12px;padding-right:12px}.ask.slim .cta .num{display:none}}
 /* questions parents ask */
 .faqs{background:var(--char);color:#fff}
 .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);margin-top:var(--gap-head)}
@@ -362,7 +378,7 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <a class="brand" href="#top"><svg viewBox="0 0 636 465" role="img" aria-label="Bigger Than Ball"><use href="#btb" fill="#fff"/></svg></a>
     <div class="links"><a href="#what">What we do</a><a href="#week">Sample week</a><a href="#plans">Memberships</a><a href="#start">How to get started</a><a href="#coaches">Meet your coaches</a><a href="#questions">Questions</a><a href="#talk">Let's talk</a></div>
     <details class="menu"><summary><i aria-hidden="true"></i>Menu</summary><div class="menu-panel"><a href="#what">What we do</a><a href="#week">Sample week</a><a href="#plans">Memberships</a><a href="#start">How to get started</a><a href="#coaches">Meet your coaches</a><a href="#questions">Questions</a><a href="#talk">Let's talk</a></div></details>
-    <a class="btn b-blue" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">Text Jett</a>
+    <a class="btn b-blue" href="#get-more-info">Get more info</a>
   </div>
 </nav>
 
@@ -376,8 +392,8 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <p class="lede">Small group training for middle school and high school athletes, boys and girls, every sport, with mentoring built in.</p>
     <p class="chip"><i></i><span>Opening January in Cool Springs.</span></p>
     <div class="cta">
-      <a class="btn b-blue magnet" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a>
-      <a class="btn b-glass" href="tel:+16152955904"><svg stroke="currentColor"><use href="#i-call"/></svg>Call <span class="num">(615) 295-5904</span></a>
+      <a class="btn b-blue magnet" href="#get-more-info">Get more info</a>
+      <a class="btn b-glass" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett</a>
     </div>
   </div>
   <div class="sports" role="img" aria-label="Every sport: football, basketball, soccer, volleyball, baseball, softball, lacrosse, track, wrestling, tennis">
@@ -394,7 +410,7 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="wrap">
     <blockquote class="sr">Every sport ends someday. What's left is the person the sport shaped.</blockquote>
     <p>At Bigger Than Ball, your athlete gets training that helps them go after it on the field: injury prevention, speed, agility, change of direction, explosiveness, and foundational strength. And in our Huddles, mentoring that builds them as a person.</p>
-    <div class="ask slim"><p><span class="lg">Want to find out more? Reach out to me.</span><span class="sm">Questions? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</span></p><div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a><a class="btn b-line" href="tel:+16152955904"><svg stroke="currentColor"><use href="#i-call"/></svg>Call <span class="num">(615) 295-5904</span></a></div></div>
+    <div class="ask slim"><p><span class="lg">Want to find out more? Reach out to me.</span><span class="sm">Questions? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</span></p><div class="cta"><a class="btn b-char" href="#get-more-info">Get more info</a><a class="btn b-line" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a></div></div>
   </div>
 </section>
 
@@ -426,7 +442,7 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
         <p class="foot">Every member gets a personal Huddle notebook to keep track of things throughout the Huddles.</p>
       </article>
     </div>
-    <div class="ask slim"><p><span class="lg">Questions about the training or the Huddle? Text or call me. I'm happy to walk you through it.</span><span class="sm">Questions? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</span></p><div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a><a class="btn b-line" href="tel:+16152955904"><svg stroke="currentColor"><use href="#i-call"/></svg>Call <span class="num">(615) 295-5904</span></a></div></div>
+    <div class="ask slim"><p><span class="lg">Questions about the training or the Huddle? Text or call me. I'm happy to walk you through it.</span><span class="sm">Questions? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</span></p><div class="cta"><a class="btn b-char" href="#get-more-info">Get more info</a><a class="btn b-line" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a></div></div>
   </div>
 </section>
 
@@ -457,7 +473,7 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
       <ul class="wk-key" aria-label="Color key"><li><i class="ath" aria-hidden="true"></i>Training session</li><li><i class="hud" aria-hidden="true"></i>Huddle</li></ul>
       <p class="wk-note">10:00 AM weekday classes fit homeschool schedules and are open to anyone, boys and girls.</p>
     </div>
-    <div class="ask"><p>Not sure which days fit your family? Let's figure it out together.</p><div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a><a class="btn b-line" href="tel:+16152955904"><svg stroke="currentColor"><use href="#i-call"/></svg>Call <span class="num">(615) 295-5904</span></a></div></div>
+    <div class="ask"><p>Not sure which days fit your family? Let's figure it out together.</p><div class="cta"><a class="btn b-char" href="#get-more-info">Get more info</a><a class="btn b-line" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a></div></div>
   </div>
 </section>
 
@@ -514,7 +530,26 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
       <li><b>Huddles:</b> Members-only mentoring. 30-minute sessions, multiple times every week.</li>
       <li><b>Recovery sessions:</b> mobility, stretching and foam rolling.</li>
     </ul>
-    <div class="ask"><p>Not sure which fits? Let's find the plan that fits best.</p><div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text or call <span class="num">(615) 295-5904</span></a></div></div>
+    <div class="ask"><p>Not sure which fits? Let's find the plan that fits best.</p><div class="cta"><a class="btn b-char" href="#get-more-info">Get more info</a><a class="btn b-line" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text or call <span class="num">(615) 295-5904</span></a></div></div>
+  </div>
+</section>
+
+<section class="getinfo band" aria-label="Get more info">
+  <div class="wrap">
+      <div class="lead" id="get-more-info">
+        <h2 class="lead-h">Interested? Get more info.</h2>
+        <!-- Name + phone go to Jett's "BTB Get More Info — Lead Tracker" sheet through a Google Apps Script web app (LEAD_URL below).
+             Jett gets an email alert. Nothing is ever sent to the parent. -->
+        <form class="lead-form" id="lead-form" method="post" action="https://script.google.com/macros/s/AKfycby2eGxmIrFrfa5riOpjI4rA9lxMiJZwtqkGDkNFQtLTrVJ-NrtJisaqkAMPeo8Li2eG/exec" novalidate>
+          <label class="lf"><span>Name</span><input name="name" type="text" autocomplete="name" maxlength="80" required></label>
+          <label class="lf"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required></label>
+          <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <input type="hidden" name="src" value="web">
+          <button class="btn b-char" type="submit">Get more info</button>
+          <p class="lead-err" role="alert" hidden></p>
+        </form>
+        <p class="lead-sub">No pressure, no commitment. I'll just text you the details.</p>
+      </div>
   </div>
 </section>
 
@@ -522,11 +557,11 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="wrap">
     <h2>How to get started:</h2>
     <div class="stepsw"><div class="track" aria-hidden="true"><i></i></div><ol class="steps">
-      <li><div class="stepno">Step 1</div><h3>Tell me about your athlete</h3><p>Their sports, their season, their goals. A quick text or call to <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a> is all it takes. No pressure, no commitment.</p></li>
+      <li><div class="stepno">Step 1</div><h3>Tell me about your athlete</h3><p>Their sports, their season, their goals. A quick text or call to <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a> is all it takes. No pressure, no commitment.</p></li>
       <li><div class="stepno">Step 2</div><h3>Find the plan that fits best</h3><p>I'll walk you through how Bigger Than Ball works, and we'll create a plan that best suits your child. Nothing is due until January.</p></li>
       <li><div class="stepno">Step 3</div><h3>Baseline testing on day one</h3><p>On their first day, we test to see where they're at. Every month after, you'll see how they're progressing.</p></li>
     </ol></div>
-    <div class="ask"><p>Ready for step one? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p><div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a><a class="btn b-line" href="tel:+16152955904"><svg stroke="currentColor"><use href="#i-call"/></svg>Call <span class="num">(615) 295-5904</span></a></div></div>
+    <div class="ask"><p>Ready for step one? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p><div class="cta"><a class="btn b-char" href="#get-more-info">Get more info</a><a class="btn b-line" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a></div></div>
   </div>
 </section>
 
@@ -573,7 +608,7 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
         </div>
       </article>
     </div>
-    <div class="ask slim"><p><span class="lg">I'd love to meet your athlete. Text or call me anytime.</span><span class="sm">Questions? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</span></p><div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a><a class="btn b-line" href="tel:+16152955904"><svg stroke="currentColor"><use href="#i-call"/></svg>Call <span class="num">(615) 295-5904</span></a></div></div>
+    <div class="ask slim"><p><span class="lg">I'd love to meet your athlete. Text or call me anytime.</span><span class="sm">Questions? Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</span></p><div class="cta"><a class="btn b-char" href="#get-more-info">Get more info</a><a class="btn b-line" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><svg stroke="currentColor"><use href="#i-msg"/></svg>Text Jett <span class="num">(615) 295-5904</span></a></div></div>
   </div>
 </section>
 
@@ -581,10 +616,10 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="wrap">
     <h2>Questions parents ask</h2>
     <div class="faq">
-      <div><h3>How do we start?</h3><p>Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>. We'll talk it through. If it's a fit, I'll send the next steps. Plans and details are shared when we talk.</p></div>
+      <div><h3>How do we start?</h3><p>Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>. We'll talk it through. If it's a fit, I'll send the next steps. Plans and details are shared when we talk.</p></div>
       <div><h3>When and where do you open?</h3><p>First day: Monday, January 4, in Cool Springs.</p></div>
       <div><h3>Is this only for football?</h3><p>No. Bigger Than Ball is for middle school and high school athletes, boys and girls, in every sport.</p></div>
-      <div><h3>What does it cost?</h3><p>Plans and details are shared when we talk. Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p></div>
+      <div><h3>What does it cost?</h3><p>Plans and details are shared when we talk. Text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p></div>
       <div><h3>What if my athlete is in season or plays more than one sport?</h3><p>Tell me about their sports and their season, and we'll build the schedule around it.</p></div>
       <div><h3>What is the Huddle?</h3><p>The Huddle is members-only mentoring built around identity, selflessness, and process over outcome. Every member gets a personal Huddle notebook.</p></div>
       <div><h3>Are there girls-only classes?</h3><p>Yes. Girls-only classes are part of the schedule, and girls can join any open class too. Text or call me and I'll point you to the right times.</p></div>
@@ -605,10 +640,10 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <div>
       <h2>Let's talk about your athlete.</h2>
       <p class="lede">Text is fastest. I'll get back to you personally, usually the same day.</p>
-      <p class="lede">Our first day is Monday, January 4, in Cool Springs. If you want your kid to be part of it, text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p>
+      <p class="lede">Our first day is Monday, January 4, in Cool Springs. If you want your kid to be part of it, text or call me at <a class="num" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p>
     </div>
     <div class="ways" id="ways">
-      <a class="way main" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball."><span class="ic"><svg aria-hidden="true"><use href="#i-msg"/></svg></span><span><b>Text Jett</b><span class="num">(615) 295-5904</span></span></a>
+      <a class="way main" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball."><span class="ic"><svg aria-hidden="true"><use href="#i-msg"/></svg></span><span><b>Text Jett</b><span class="num">(615) 295-5904</span></span></a>
       <a class="way" href="tel:+16152955904"><span class="ic"><svg aria-hidden="true"><use href="#i-call"/></svg></span><span><b>Call</b><span class="num">(615) 295-5904</span></span></a>
       <a class="way" href="mailto:jett@btbtn.com"><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><b>Email</b><span>jett@btbtn.com</span></span></a>
       <a class="way" href="https://www.instagram.com/biggerthanballtn/" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><span><b>Instagram</b><span>@biggerthanballtn</span></span></a>
@@ -625,7 +660,7 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   </div>
 </footer>
 
-<div class="bar"><a class="btn b-blue" href="sms:+16152955904?&amp;body=Hi%20Jett%2C%20I'd%20like%20to%20learn%20more%20about%20Bigger%20Than%20Ball.">Text Jett</a><a class="btn b-ghost" href="tel:+16152955904">Call</a></div>
+<div class="bar"><a class="btn b-blue" href="#get-more-info">Get more info</a><a class="btn b-ghost" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">Text Jett</a></div>
 
 <script>
 {
@@ -669,6 +704,41 @@ footer a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.open = false; }));
     addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
     addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  }
+}
+</script>
+<script>
+{
+  // "Get more info" form. LEAD_URL = the Apps Script web app's /exec address. Empty = not connected yet.
+  const LEAD_URL = 'https://script.google.com/macros/s/AKfycby2eGxmIrFrfa5riOpjI4rA9lxMiJZwtqkGDkNFQtLTrVJ-NrtJisaqkAMPeo8Li2eG/exec';
+  const f = document.getElementById('lead-form');
+  if (f) {
+    const t0 = Date.now(), err = f.querySelector('.lead-err'), btn = f.querySelector('button');
+    const TEXT = `please text me at <a href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.`;
+    const src = new URLSearchParams(location.search).get('src');
+    if (src) f.elements.src.value = src.replace(/[^a-z]/gi, '').slice(0, 12);
+    if (LEAD_URL) f.action = LEAD_URL;
+    const say = (msg, el) => { err.innerHTML = msg; err.hidden = !msg; if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); } };
+    const reset = () => { btn.disabled = false; btn.textContent = 'Get more info'; };
+    f.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = f.elements.name, phone = f.elements.phone;
+      [name, phone].forEach(i => i.removeAttribute('aria-invalid'));
+      let d = phone.value.replace(/\D/g, '');
+      if (d.length === 11 && d[0] === '1') d = d.slice(1);
+      if (!name.value.trim()) return say('Please add your name.', name);
+      if (!/^[2-9]\d{2}[2-9]\d{6}$/.test(d)) return say('Please check the phone number, with the area code.', phone);
+      if (!LEAD_URL) return say('The form isn\'t connected yet, so ' + TEXT);
+      say(''); btn.disabled = true; btn.textContent = 'Sending...';
+      const body = new URLSearchParams({ name: name.value.trim(), phone: d, website: f.elements.website.value, src: f.elements.src.value, t: String(Date.now() - t0), mode: 'json' });
+      fetch(LEAD_URL, { method: 'POST', body }).then(r => r.json()).then(j => {
+        if (j && j.ok) { location.href = 'thanks.html'; return; }
+        reset();
+        if (j && j.error === 'phone') return say('Please check the phone number, with the area code.', phone);
+        if (j && j.error === 'name') return say('Please add your name.', name);
+        say('That didn\'t go through, so ' + TEXT);
+      }).catch(() => { reset(); say('That didn\'t go through, so ' + TEXT); });
+    });
   }
 }
 </script>

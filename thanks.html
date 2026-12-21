@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Dec 21 2026 (Marketing). Thank-you page after the "Get more info" form. Show Jett before publishing. -->
+<title>Thanks! | Bigger Than Ball</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1F24">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+@font-face{font-family:"Barlow Semi Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-sc-700.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-var.woff2) format("woff2")}
+:root{color-scheme:light;--char:#1B1F24;--blue:#6DB3E6;--paper:#F3F5F7;--line:#DDE2E7;--mute:#55606C;--soft:#C3CAD2}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--char);font:17px/1.6 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--char);text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.nav{background:var(--char);color:#fff}
+.nav .in{max-width:920px;margin:0 auto;padding:0 max(5vw,16px);min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav a{color:#fff;text-decoration:none;font-family:"Barlow Semi Condensed",sans-serif;font-weight:700;font-size:19px;letter-spacing:.06em;text-transform:uppercase}
+.nav a.back{font-family:Inter,sans-serif;font-weight:500;font-size:15px;letter-spacing:0;text-transform:none;color:var(--soft)}
+.nav a:hover{color:#fff}
+.top{background:var(--char);color:#fff;padding:clamp(48px,8vw,96px) max(5vw,16px) clamp(44px,7vw,80px);border-top:1px solid rgba(255,255,255,.08)}
+.top .in,main{max-width:920px;margin:0 auto}
+.top h1{font-size:clamp(44px,7vw,76px);line-height:.95}
+.top h1 .b{color:var(--blue)}
+.top p{color:#DCE3EA;font-size:clamp(17px,1.6vw,20px);max-width:620px;margin:20px 0 0}
+main{padding:0 max(5vw,16px)}
+section{padding:clamp(48px,7vw,80px) 0;border-top:1px solid var(--line)}
+section:first-child{border-top:0}
+h2{font-size:clamp(34px,4.6vw,52px)}
+.lede{color:var(--mute);margin:14px 0 0;max-width:620px}
+.cal{display:block;margin-top:28px;max-width:600px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px rgba(27,31,36,.10)}
+.cal img{display:block;width:100%;height:auto}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:20px;font-weight:600}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.part{background:var(--paper);border-radius:20px;padding:26px 26px 28px}
+.part .lab{font:600 13px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.part h3{font-size:clamp(28px,3vw,34px);margin-top:10px}
+.part h3 .b{color:#2F7FB8}
+.part p{margin:12px 0 0;color:#36404A}
+.part ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.part li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px;font-weight:500}
+.part.wide{grid-column:1/-1}
+@media(max-width:700px){.parts{grid-template-columns:1fr}}
+.talk{text-align:left}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none}
+.b-char{background:var(--char);color:#fff}
+.b-char:hover{background:#000}
+.b-line{border:1.5px solid var(--char);color:var(--char)}
+.b-line:hover{background:var(--char);color:#fff}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:600px){.cta .btn{width:100%}}
+footer{background:#121519;color:var(--soft);font-size:15px;padding:32px max(5vw,16px)}
+footer .in{max-width:920px;margin:0 auto}
+footer a{color:var(--soft)}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main"><div class="in"><a href="./">Bigger Than Ball</a><a class="back" href="./">Back to home</a></div></nav>
+
+<header class="top"><div class="in">
+  <h1>Thanks! <span class="b">I'll text you the details soon.</span></h1>
+  <p>While you wait, here's the January schedule and what a week at Bigger Than Ball looks like.</p>
+</div></header>
+
+<main>
+  <section id="schedule" aria-labelledby="h-schedule">
+    <h2 id="h-schedule">The January schedule</h2>
+    <p class="lede">Classes start Monday, January 4, in Cool Springs. All times are Central.</p>
+    <a class="cal" href="january-2027-schedule.png"><img src="january-2027-schedule.png" width="1080" height="3034" decoding="async" alt="Bigger Than Ball January 2027 schedule. Classes start Monday, January 4, with baseline testing at 10:00, 12:00, 2:00, 4:30 or 5:30. Monday through Thursday: 10:00 AM Training session and 11:00 AM Huddle. Mondays and Thursdays: Recovery at 3:30, Training at 4:00, Huddle at 5:00, Training and Girls Training at 5:30, Huddle and Girls Huddle at 6:30, Recovery at 7:00. Tuesdays: outdoor speed day at 4:00. Wednesdays: Recovery at 3:30 and Training at 4:00. Saturdays: Training at 8:30, Huddle at 9:30, Training and Girls Training at 10:00, Huddle and Girls Huddle at 11:00. Monday, January 18 (no school) has morning classes in place of the 10:00 class. Closed January 1. Fridays and Sundays off."></a>
+    <div class="links"><a href="january-2027-schedule.png">Open it full size</a><a href="january-2027-schedule.pdf">Print version (PDF)</a></div>
+  </section>
+
+  <section id="week" aria-labelledby="h-week">
+    <h2 id="h-week">What a week at Bigger Than Ball looks like</h2>
+    <div class="parts">
+      <article class="part">
+        <div class="lab">Training sessions</div>
+        <h3>60 minutes. <span class="b">Every rep coached.</span></h3>
+        <ul aria-label="What we train"><li>Speed</li><li>Agility</li><li>Change of direction</li><li>Explosiveness</li><li>Foundational strength</li><li>Injury prevention</li></ul>
+      </article>
+      <article class="part">
+        <div class="lab">Huddles</div>
+        <h3>Members-only <span class="b">mentoring.</span></h3>
+        <p>30-minute sessions, multiple times every week. Built around identity, selflessness and process over outcome.</p>
+      </article>
+      <article class="part">
+        <div class="lab">Recovery sessions</div>
+        <h3>Mobility, stretching and <span class="b">foam rolling.</span></h3>
+        <p>30-minute sessions, included in every membership.</p>
+      </article>
+      <article class="part">
+        <div class="lab">Monthly testing</div>
+        <h3>Tested on <span class="b">day one.</span> Then every month.</h3>
+        <p>An individualized report card that shows your athlete's progress.</p>
+      </article>
+      <article class="part wide">
+        <div class="lab">Memberships</div>
+        <h3>Every plan includes <span class="b">unlimited Huddles</span> and Recovery.</h3>
+        <p>The difference is how many Training sessions a week: 2-Day, 3-Day or 4-Day. Or Huddle only, built for athletes in season. Month to month. Nothing due until January.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="talk" id="talk" aria-labelledby="h-talk">
+    <h2 id="h-talk">Tell me about your athlete.</h2>
+    <p class="lede">Questions before I text you? Text or call me at <a href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">(615) 295-5904</a>.</p>
+    <div class="cta"><a class="btn b-char" href="sms:+16152955904?&amp;body=Hi%21%20I'd%20like%20more%20info%20about%20Bigger%20Than%20Ball.">Text Jett</a><a class="btn b-line" href="tel:+16152955904">Call (615) 295-5904</a></div>
+  </section>
+</main>
+
+<footer><div class="in">Bigger Than Ball LLC · Franklin, TN · <a href="tel:+16152955904">(615) 295-5904</a> · <a href="mailto:jett@btbtn.com">jett@btbtn.com</a> · <a href="https://www.instagram.com/biggerthanballtn/" target="_blank" rel="noopener">Instagram @biggerthanballtn</a><br>© 2026 Bigger Than Ball LLC · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div></footer>
+</body>
+</html>
